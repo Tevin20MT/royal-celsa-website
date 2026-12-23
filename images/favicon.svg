@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Royal Celsa</title>
+  <rect width="64" height="64" rx="14" fill="#432d46"/>
+  <path fill="#f1d18e" d="M32 4l7 8-7 6-7-6z"/>
+  <path fill="#fff2ee" d="M21 56C-5 25 3 5 43 31 10 16 5 24 21 56Zm22 0C69 25 61 5 21 31 54 16 59 24 43 56Z"/>
+  <path fill="#f1d18e" d="M28 56C16 37 12 15 31 21 20 22 26 44 28 56Zm8 0C48 37 52 15 33 21 44 22 38 44 36 56Z"/>
+</svg>
